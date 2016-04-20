@@ -1,0 +1,2 @@
+When a user initially visits a site that is using the Zend ABAC ACL module, they will be see a red button with the word "guest" on it, signifying that they are viewing the site as a guest who has not been authenticated to the module.
+!(screenshot)[http://www.zendabacacl.net/wp-content/uploads/2016/04/guest_user.png]
