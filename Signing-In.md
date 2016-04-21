@@ -5,7 +5,7 @@ When a user initially visits a site that is using the Zend ABAC ACL module, they
 
 The user may log into the web application by pressing the user button, which will send the user to a login screen as shown below:
 
-![screenshot](http://www.zendabacacl.net/wp-content/uploads/2016/04/login.png)
+![screenshot](http://www.zendabacacl.net/wp-content/uploads/2016/04/Selection_025.png)
 
 
 The user can enter their credentials and select the "Sign In" button to be authenticated to the system. Upon successful authentication, the red user button will become green and will show the name of the currently authenticated user as seen below:
