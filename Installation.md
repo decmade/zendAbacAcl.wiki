@@ -15,3 +15,58 @@ What should always be the first step in any changes in software development may 
 * Your web browser will go through it's file download process and you will have the ZIP file in the folder that you have chosen to send your downloads to. If you do not understand the latter sentence without me providing more clarification, **STOP! Get Help!** 
 
 ## Extract the ZIP files into a folder 
+
+* The specific steps involved with this process are dependent upon your operating system and how it handles ZIP files. Generally speaking, this process involves right-clicking on the ZIP file and choosing an option to "Extract ..." the contents from the context menu that appears beside it as the screenshot below shows from a Windows 10 OS:
+
+![screenshot](http://www.zendabacacl.net/wp-content/uploads/2016/04/extract.png)
+
+## Copy the Module Into Your Framework
+
+* Open the extracted files and navigate to: zendAbacAcl-master\module
+* Open the file structure for your existing Zend Framework web application and navigate to its "module" directory
+* Copy the "Acl" folder from the downloaded files into your Zend web application's "module" directory
+
+## Add User Button to your default layout
+* The main Application module of your Zend web application defines the default layout of your site in its directory structure at the following:
+*: [Your Site's Root Folder]\module\Application\view\layout\layout.phtml
+* To added the User Button to the navigation bar at is shown on the ![Demo](http://demo.zendabacacl.net) page, you will need to insert the following code into the layout file:
+
+```
+     <!--  adding navbar content to the right of the menu, do this -->
+     <ul class="nav navbar-nav pull-right">
+          <li class="navbar-btn"><?php echo $this->userBadge; ?></li>
+     </ul>
+```
+
+*: The code should be nested inside the "nav" tags for the "navbar" as follows:
+
+```
+ <nav class="navbar navbar-inverse navbar-fixed-top" role="navigation">
+            <div class="container">
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                    <a class="navbar-brand" href="#" onclick="window.open('<?php echo $dcsUrl; ?>');return false;"><img src="<?php echo $this->basePath('img/dcs-logo.png') ?>" alt="DCS HCM App Portal"/>&nbsp;<?php echo $this->translate('DCS HCM App Portal') ?></a>
+                </div>
+                <div class="collapse navbar-collapse">
+					<?php
+						echo $this->navigation('navigation')
+						->menu()
+						->setMinDepth(0)
+						->setMaxDepth(0)
+						->setUlClass('nav navbar-nav')
+						->setPartial('partial/navigation');
+					?>
+
+		    <!--  adding navbar content to the right of the menu, do this -->
+                    <ul class="nav navbar-nav pull-right">
+                    	<li class="navbar-btn"><?php echo $this->userBadge; ?></li>
+                    </ul>
+                </div><!--/.nav-collapse -->
+            </div>
+        </nav>
+```
+*: Note that the list containing the User Button starts ***AFTER*** the list of your menu items on the site but inside of the `<div class="collapse nav-bar-collapse"> ... </div>` tags. This is important for Twitter Bootstrap formatting and rendering. If you do not do it this way or some better way, it will align the User Button in a weird way on top. An example of this is below:
