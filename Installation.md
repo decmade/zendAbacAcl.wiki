@@ -28,6 +28,12 @@ What should always be the first step in any changes in software development may 
 * Open the file structure for your existing Zend Framework web application and navigate to its "module" directory
 * Copy the "Acl" folder from the downloaded files into your Zend web application's "module" directory
 
+## Activate the Module In Your Framework
+* Open the file structure for your existing Zend Framework web application and navigate to its "config" directory
+* Open the "application.config" file
+* add the "Acl" module to the $modules array as show below:
+![screenshot](http://www.zendabacacl.net/wp-content/uploads/2016/04/activate-module.png)
+
 ## Add User Button to your default layout
 * The main Application module of your Zend web application defines the default layout of your site in its directory structure at the following:
     [Your Site's Root Folder]\module\Application\view\layout\layout.phtml
