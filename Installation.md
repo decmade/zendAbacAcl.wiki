@@ -33,6 +33,9 @@ What should always be the first step in any changes in software development may 
 * Open the "application.config" file
 * add the "Acl" module to the $modules array as show below:
 ![screenshot](http://www.zendabacacl.net/wp-content/uploads/2016/04/activate-module.png)
+* save the file
+
+**The module is functionally installed after completing this step, however, in order to interface with it an see it working we need to install the User Button and message feedback elements into the site's layout.**
 
 ## Add User Button to your default layout
 * The main Application module of your Zend web application defines the default layout of your site in its directory structure at the following:
