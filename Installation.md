@@ -28,8 +28,8 @@ What should always be the first step in any changes in software development may 
 
 ## Add User Button to your default layout
 * The main Application module of your Zend web application defines the default layout of your site in its directory structure at the following:
-*: [Your Site's Root Folder]\module\Application\view\layout\layout.phtml
-* To added the User Button to the navigation bar at is shown on the ![Demo](http://demo.zendabacacl.net) page, you will need to insert the following code into the layout file:
+    [Your Site's Root Folder]\module\Application\view\layout\layout.phtml
+* To add the User Button to the navigation bar at is shown on the ![Demo](http://demo.zendabacacl.net) page, you will need to insert the following code into the layout file:
 
 ```
      <!--  adding navbar content to the right of the menu, do this -->
