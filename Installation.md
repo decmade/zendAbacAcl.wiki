@@ -84,5 +84,8 @@ What should always be the first step in any changes in software development may 
      </ul>
 
      </div>
+```
 
 **This is important for Twitter Bootstrap formatting and rendering. If you do not do it this way or some better way, it will align the User Button in a weird way on top. An example of this is below:**
+
+    ![screenshot](http://www.zendabacacl.net/wp-content/uploads/2016/04/bad-wrap.png)
