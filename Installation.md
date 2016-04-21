@@ -5,7 +5,7 @@ What should always be the first step in any changes in software development may 
 
 ## Download the current ZIP archive of the files
 
-* Point your web browser to the GitHub page for the project at the [GitHub Page Link](https://github.com/decmade/zendAbacAcl)
+* Point your web browser to the Code page for this project at the [GitHub Code Page Link](https://github.com/decmade/zendAbacAcl)
 * Select the "Download ZIP" button in the top right corner of the main project page 
 *: ![screenshot](http://www.zendabacacl.net/wp-content/uploads/2016/04/acl_download.png)
 * Your web browser will go through it's file download process and you will have the ZIP file in the folder that you have chosen to send your downloads to. If you do not understand the latter sentence without me providing more clarification, **STOP! Get Help!** 
