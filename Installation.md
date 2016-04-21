@@ -1,7 +1,9 @@
 # Installing the Zend ABAC ACL Module
+
 ## Backup your current Zend PHP Framework Applications Directory
 
 What should always be the first step in any changes in software development may not always be obvious to new programmers. Before attempting to install this or any other module into your current framework, always backup the current working set. It is most highly recommended that you install the module in a copy of your current framework in a separate development environment. In the spirit of words of the hip hop artist Juvenile, when attempting to install this module into an existing directory structure of working PHP applications, "your better back that thang up!".
+
 ## Install the Doctrine ORM Module
 
 * If you do not have the Doctrine ORM Module installed in your Zend Framework already, you can follow the steps for installation of the Doctrine ORM module shown in the ReadMe at the bottom of the [Doctrine GitHub Page](https://github.com/doctrine/DoctrineORMModule).
@@ -88,4 +90,4 @@ What should always be the first step in any changes in software development may 
 
 **This is important for Twitter Bootstrap formatting and rendering. If you do not do it this way or some better way, it will align the User Button in a weird way on top. An example of this is below:**
 
-    ![screenshot](http://www.zendabacacl.net/wp-content/uploads/2016/04/bad-wrap.png)
+![screenshot](http://www.zendabacacl.net/wp-content/uploads/2016/04/bad-wrap.png)
