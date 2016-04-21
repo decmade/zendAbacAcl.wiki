@@ -51,7 +51,7 @@ What should always be the first step in any changes in software development may 
 ***The code should be nested inside the "nav" tags for the "navbar" as follows:***
 
 ```html
- <nav class="navbar navbar-inverse navbar-fixed-top" role="navigation">
+        <nav class="navbar navbar-inverse navbar-fixed-top" role="navigation">
             <div class="container">
                 <div class="navbar-header">
                     <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
@@ -59,19 +59,18 @@ What should always be the first step in any changes in software development may 
                         <span class="icon-bar"></span>
                         <span class="icon-bar"></span>
                     </button>
-                    <a class="navbar-brand" href="#" onclick="window.open('<?php echo $dcsUrl; ?>');return false;"><img src="<?php echo $this->basePath('img/dcs-logo.png') ?>" alt="DCS HCM App Portal"/>&nbsp;<?php echo $this->translate('DCS HCM App Portal') ?></a>
+                    <a class="navbar-brand" href="<?php echo $this->url('home') ?>"><img src="<?php echo $this->basePath('img/zf2-logo.png') ?>" alt="Zend Framework 2"/>&nbsp;<?php echo $this->translate('Skeleton Application') ?></a>
                 </div>
                 <div class="collapse navbar-collapse">
-		     <ul class="nav navbar-nav">
-                          <li class="active">
-                               <a href="<?php echo $this->url('home') ?>"><?php echo $this->translate('Home') ?></a>
-                          </li>
+                    <ul class="nav navbar-nav">
+                        <li class="active"><a href="<?php echo $this->url('home') ?>"><?php echo $this->translate('Home') ?></a></li>
                     </ul>
 
-		    <!--  adding navbar content to the right of the menu, do this -->
+                    <!--  adding navbar content to the right of the menu, do this -->
                     <ul class="nav navbar-nav pull-right">
                     	<li class="navbar-btn"><?php echo $this->userBadge; ?></li>
                     </ul>
+
                 </div><!--/.nav-collapse -->
             </div>
         </nav>
