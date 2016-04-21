@@ -11,7 +11,7 @@ What should always be the first step in any changes in software development may 
 
 * Point your web browser to the Code page for this project at the [GitHub Code Page Link](https://github.com/decmade/zendAbacAcl)
 * Select the "Download ZIP" button in the top right corner of the main project page 
-*: ![screenshot](http://www.zendabacacl.net/wp-content/uploads/2016/04/acl_download.png)
+    ![screenshot](http://www.zendabacacl.net/wp-content/uploads/2016/04/acl_download.png)
 * Your web browser will go through it's file download process and you will have the ZIP file in the folder that you have chosen to send your downloads to. If you do not understand the latter sentence without me providing more clarification, **STOP! Get Help!** 
 
 ## Extract the ZIP files into a folder 
@@ -31,7 +31,7 @@ What should always be the first step in any changes in software development may 
     [Your Site's Root Folder]\module\Application\view\layout\layout.phtml
 * To add the User Button to the navigation bar at is shown on the ![Demo](http://demo.zendabacacl.net) page, you will need to insert the following code into the layout file:
 
-```
+```html
      <!--  adding navbar content to the right of the menu, do this -->
      <ul class="nav navbar-nav pull-right">
           <li class="navbar-btn"><?php echo $this->userBadge; ?></li>
@@ -40,7 +40,7 @@ What should always be the first step in any changes in software development may 
 
     The code should be nested inside the "nav" tags for the "navbar" as follows:
 
-```
+```html
  <nav class="navbar navbar-inverse navbar-fixed-top" role="navigation">
             <div class="container">
                 <div class="navbar-header">
@@ -69,4 +69,5 @@ What should always be the first step in any changes in software development may 
             </div>
         </nav>
 ```
+
     *Note that the list containing the User Button starts *AFTER* the list of your menu items on the site but inside of the `<div class="collapse nav-bar-collapse"> ... </div>` tags. This is important for Twitter Bootstrap formatting and rendering. If you do not do it this way or some better way, it will align the User Button in a weird way on top. An example of this is below:*
