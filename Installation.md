@@ -8,6 +8,6 @@ What should always be the first step in any changes in software development may 
 * Point your web browser to the GitHub page for the project at (https://github.com/decmade/zendAbacAcl)
 * Select the "Download ZIP" button in the top right corner of the main project page 
 *: ![screenshot](http://www.zendabacacl.net/wp-content/uploads/2016/04/acl_download.png)
-* Your web browser will go through it's file download process and you will have the ZIP file in the folder that you have chosen to send your downloads to. If you do not understand what the latter sentence without more clarification, **STOP!** 
+* Your web browser will go through it's file download process and you will have the ZIP file in the folder that you have chosen to send your downloads to. If you do not understand the latter sentence without me providing more clarification, **STOP! Get Help!** 
 
 ## Extract the ZIP files into a folder 
