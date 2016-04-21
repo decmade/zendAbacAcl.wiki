@@ -37,8 +37,7 @@ What should always be the first step in any changes in software development may 
           <li class="navbar-btn"><?php echo $this->userBadge; ?></li>
      </ul>
 ```
-
-    The code should be nested inside the "nav" tags for the "navbar" as follows:
+***The code should be nested inside the "nav" tags for the "navbar" as follows:***
 
 ```html
  <nav class="navbar navbar-inverse navbar-fixed-top" role="navigation">
@@ -70,4 +69,20 @@ What should always be the first step in any changes in software development may 
         </nav>
 ```
 
-    *Note that the list containing the User Button starts *AFTER* the list of your menu items on the site but inside of the `<div class="collapse nav-bar-collapse"> ... </div>` tags. This is important for Twitter Bootstrap formatting and rendering. If you do not do it this way or some better way, it will align the User Button in a weird way on top. An example of this is below:*
+**Note that the list containing the User Button starts *AFTER* the list of your menu items on the site but inside of the nav-bar-collapse div tags:**
+
+```html
+     <div class="collapse nav-bar-collapse"> 
+
+      [menu items list here]
+
+      ... 
+
+     <!--  adding navbar content to the right of the menu, do this -->
+     <ul class="nav navbar-nav pull-right">
+          <li class="navbar-btn"><?php echo $this->userBadge; ?></li>
+     </ul>
+
+     </div>
+
+**This is important for Twitter Bootstrap formatting and rendering. If you do not do it this way or some better way, it will align the User Button in a weird way on top. An example of this is below:**
