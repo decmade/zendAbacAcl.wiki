@@ -62,14 +62,11 @@ What should always be the first step in any changes in software development may 
                     <a class="navbar-brand" href="#" onclick="window.open('<?php echo $dcsUrl; ?>');return false;"><img src="<?php echo $this->basePath('img/dcs-logo.png') ?>" alt="DCS HCM App Portal"/>&nbsp;<?php echo $this->translate('DCS HCM App Portal') ?></a>
                 </div>
                 <div class="collapse navbar-collapse">
-					<?php
-						echo $this->navigation('navigation')
-						->menu()
-						->setMinDepth(0)
-						->setMaxDepth(0)
-						->setUlClass('nav navbar-nav')
-						->setPartial('partial/navigation');
-					?>
+		     <ul class="nav navbar-nav">
+                          <li class="active">
+                               <a href="<?php echo $this->url('home') ?>"><?php echo $this->translate('Home') ?></a>
+                          </li>
+                    </ul>
 
 		    <!--  adding navbar content to the right of the menu, do this -->
                     <ul class="nav navbar-nav pull-right">
