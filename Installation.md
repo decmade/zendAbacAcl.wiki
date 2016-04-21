@@ -5,6 +5,7 @@ What should always be the first step in any changes in software development may 
 ## Install the Doctrine ORM Module
 
 * If you do not have the Doctrine ORM Module installed in your Zend Framework already, you can follow the steps for installation of the Doctrine ORM module shown in the ReadMe at the bottom of the [Doctrine GitHub Page](https://github.com/doctrine/DoctrineORMModule).
+* If you want to further customize the behavior of the ACL, a basic understanding of the Doctrine ORM Module is essential. All the data entities that are persisted in the database by this module use the Doctrine ORM Module to do so.
 
 ## Download the current ZIP archive of the files
 
