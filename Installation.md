@@ -38,7 +38,7 @@ What should always be the first step in any changes in software development may 
      </ul>
 ```
 
-*: The code should be nested inside the "nav" tags for the "navbar" as follows:
+    The code should be nested inside the "nav" tags for the "navbar" as follows:
 
 ```
  <nav class="navbar navbar-inverse navbar-fixed-top" role="navigation">
@@ -69,4 +69,4 @@ What should always be the first step in any changes in software development may 
             </div>
         </nav>
 ```
-*: Note that the list containing the User Button starts ***AFTER*** the list of your menu items on the site but inside of the `<div class="collapse nav-bar-collapse"> ... </div>` tags. This is important for Twitter Bootstrap formatting and rendering. If you do not do it this way or some better way, it will align the User Button in a weird way on top. An example of this is below:
+    *Note that the list containing the User Button starts *AFTER* the list of your menu items on the site but inside of the `<div class="collapse nav-bar-collapse"> ... </div>` tags. This is important for Twitter Bootstrap formatting and rendering. If you do not do it this way or some better way, it will align the User Button in a weird way on top. An example of this is below:*
