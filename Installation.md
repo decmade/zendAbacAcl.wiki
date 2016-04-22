@@ -97,4 +97,13 @@ What should always be the first step in any changes in software development may 
 
 ![screenshot](http://www.zendabacacl.net/wp-content/uploads/2016/04/bad-wrap.png)
 
+## Add feedback messages into main layout
+* The feedback messages should be inserted in the body of the HTML in the same div as the content to render as designed as shown below:
+```
+<!--  add flash messages for user feedback -->
+        	<?php echo $this->aclMessages; ?>
+            <?php echo $this->content; ?>
+```
+## All Done!!
+Now you can start setting permissions on routes and importing users and attributes according to your access control strategy.
 
