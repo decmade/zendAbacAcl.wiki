@@ -106,7 +106,7 @@ VALUES
 );
 
 ```
-This will add the 'dev' user with the 'siteadministrator' attribute set to a value of '1'. The 'siteadministrator' attribute is a mandatory one for importing user and attribute data.
+This will add the 'dev' user with a default password of 'password' and assign it the 'siteadministrator' attribute set to a value of '1'. The 'siteadministrator' attribute is a mandatory one for having access to import user and attribute data. Any user with the 'siteadministrator' attribute set to '1' will be able to affect the permissions of other users.
 
 ## Copy the Module Into Your Framework
 
