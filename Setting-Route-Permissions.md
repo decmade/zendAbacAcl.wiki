@@ -37,7 +37,7 @@ You can also user arrays to specify an OR condition. Elements in an array are ev
 ```
 Because the first level of the 'accessDqlConfig' array in the example above has nested arrays, each nested array is evaluated as an OR clause. The configuration above would grant access to a user with either:
 * An attribute named "admin" with a value of "1" AND a "sitecode" attribute with a value like '10%'  **OR**
-* An attribute name "developer" with a value of "1"
+* An attribute named "developer" with a value of "1"
 
 The concept behind this nested array policy is that the arrays group criteria. The only reason to group criteria together in a nested array is because there could be more than one grouping that has access. Otherwise, all criteria can just be elements of the first level of the 'accessDqlConfig' array.
 
