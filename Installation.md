@@ -2,7 +2,7 @@
 
 ## Backup your current Zend PHP Framework Applications Directory
 
-What should always be the first step in any changes in software development may not always be obvious to new programmers. Before attempting to install this or any other module into your current framework, always backup the current working set. It is most highly recommended that you install the module in a copy of your current framework in a separate development environment. In the spirit of words of the hip hop artist Juvenile, when attempting to install this module into an existing directory structure of working PHP applications, "your better back that thang up!".
+What should always be the first step in any changes in software development may not always be obvious to new programmers. Before attempting to install this or any other module into your current framework, always backup the current working set. It is most highly recommended that you install the module in a copy of your current framework in a separate development environment. 
 
 ## Install the Doctrine ORM Module
 
