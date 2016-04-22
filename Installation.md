@@ -35,6 +35,89 @@ What should always be the first step in any changes in software development may 
 ![screenshot](http://www.zendabacacl.net/wp-content/uploads/2016/04/activate-module.png)
 * save the file
 
+## Add ACL tables to the database with a superuser account for administration:
+* open the database that your Doctrine ORM configuration points to as your persistent storage for your site
+* run the following minimum table creation scripts which was done in MySQL (copy & paste)
+
+```sql
+
+CREATE TABLE `acl_user` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `added` datetime NOT NULL,
+  `removed` datetime DEFAULT NULL,
+  `identity` varchar(30) COLLATE utf8_unicode_ci NOT NULL,
+  `credential` varchar(60) COLLATE utf8_unicode_ci NOT NULL,
+  `status` int(11) NOT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `UNIQ_AA9FB75A6A95E9C4` (`identity`)
+) ENGINE=InnoDB AUTO_INCREMENT=15 DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
+
+CREATE TABLE `acl_attribute` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `userid` int(11) DEFAULT NULL,
+  `added` datetime NOT NULL,
+  `removed` datetime DEFAULT NULL,
+  `name` varchar(30) COLLATE utf8_unicode_ci NOT NULL,
+  `value` varchar(100) COLLATE utf8_unicode_ci NOT NULL,
+  PRIMARY KEY (`id`),
+  KEY `IDX_8D7FD9CEF132696E` (`userid`),
+  CONSTRAINT `FK_8D7FD9CEF132696E` FOREIGN KEY (`userid`) REFERENCES `acl_user` (`id`)
+) ENGINE=InnoDB AUTO_INCREMENT=21 DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
+
+CREATE TABLE `acl_session` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `userid` int(11) DEFAULT NULL,
+  `added` datetime NOT NULL,
+  `removed` datetime DEFAULT NULL,
+  `ipAddress` varchar(15) COLLATE utf8_unicode_ci DEFAULT NULL,
+  `expires` datetime NOT NULL,
+  PRIMARY KEY (`id`),
+  KEY `IDX_BB74DE17F132696E` (`userid`),
+  CONSTRAINT `FK_BB74DE17F132696E` FOREIGN KEY (`userid`) REFERENCES `acl_user` (`id`)
+) ENGINE=InnoDB AUTO_INCREMENT=24 DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
+```
+In order to be able to log in as the default superuser 'dev' and administer the module, you will need to insert the following data at minimum:
+
+```sql
+INSERT INTO 
+   `acl_user` 
+(
+   added,
+   removed,
+   identity,
+   credential,
+   status
+)
+VALUES 
+(
+   now(),
+   NULL,
+   'dev',
+   '$2y$10$q6mjNmbgH7qSB8W7UsJbfOETJo57aKimzD/ITgeCD3OQ4FuPKacbW',
+   1
+);
+
+INSERT INTO 
+   `acl_attribute` 
+(
+   userid,
+   added,
+   removed,
+   name,
+   value
+) 
+VALUES 
+(
+   1,
+   now(),
+   NULL,
+   'siteadministrator',
+   '1'
+);
+
+```
+This will add the 'dev' user with the 'siteadministrator' attribute set to a value of '1'.
+
 **The module is functionally installed after completing this step, however, in order to interface with it an see it working we need to install the User Button and message feedback elements into the site's layout.**
 
 ## Add User Button to your default layout
