@@ -22,22 +22,10 @@ What should always be the first step in any changes in software development may 
 
 ![screenshot](http://www.zendabacacl.net/wp-content/uploads/2016/04/extract.png)
 
-## Copy the Module Into Your Framework
-
-* Open the extracted files and navigate to: zendAbacAcl-master\module
-* Open the file structure for your existing Zend Framework web application and navigate to its "module" directory
-* Copy the "Acl" folder from the downloaded files into your Zend web application's "module" directory
-
-## Activate the Module In Your Framework
-* Open the file structure for your existing Zend Framework web application and navigate to its "config" directory
-* Open the "application.config" file
-* add the "Acl" module to the $modules array as show below:
-![screenshot](http://www.zendabacacl.net/wp-content/uploads/2016/04/activate-module.png)
-* save the file
 
 ## Add ACL tables to the database with a superuser account for administration:
 * open the database that your Doctrine ORM configuration points to as your persistent storage for your site
-* run the following minimum table creation scripts which was done in MySQL (copy & paste)
+* run the following table creation scripts which was done in MySQL during development
 
 ```sql
 
@@ -76,6 +64,8 @@ CREATE TABLE `acl_session` (
   CONSTRAINT `FK_BB74DE17F132696E` FOREIGN KEY (`userid`) REFERENCES `acl_user` (`id`)
 ) ENGINE=InnoDB AUTO_INCREMENT=24 DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
 ```
+You can also use the [Dortine ORM Schema Tool](http://doctrine-orm.readthedocs.org/projects/doctrine-orm/en/latest/reference/tools.html) to create the database tables if you are comfortable with those console commands.
+
 In order to be able to log in as the default superuser 'dev' and administer the module, you will need to insert the following data at minimum:
 
 ```sql
@@ -116,7 +106,20 @@ VALUES
 );
 
 ```
-This will add the 'dev' user with the 'siteadministrator' attribute set to a value of '1'.
+This will add the 'dev' user with the 'siteadministrator' attribute set to a value of '1'. The 'siteadministrator' attribute is a mandatory one for importing user and attribute data.
+
+## Copy the Module Into Your Framework
+
+* Open the extracted files and navigate to: zendAbacAcl-master\module
+* Open the file structure for your existing Zend Framework web application and navigate to its "module" directory
+* Copy the "Acl" folder from the downloaded files into your Zend web application's "module" directory
+
+## Activate the Module In Your Framework
+* Open the file structure for your existing Zend Framework web application and navigate to its "config" directory
+* Open the "application.config" file
+* add the "Acl" module to the $modules array as show below:
+![screenshot](http://www.zendabacacl.net/wp-content/uploads/2016/04/activate-module.png)
+* save the file
 
 **The module is functionally installed after completing this step, however, in order to interface with it an see it working we need to install the User Button and message feedback elements into the site's layout.**
 
