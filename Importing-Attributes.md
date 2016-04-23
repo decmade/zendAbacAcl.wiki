@@ -8,11 +8,11 @@ If this option is selected, the user will be routed to the Import Form as shown 
 
 ![screenshot](http://www.zendabacacl.net/wp-content/uploads/2016/04/Selection_029.png)
 
-In order to import attributes, the "Import Type" field must be set to "Attributes". The user then selects the "Browse" button to select the file to be imported.
+In order to import attributes, the "Import Type" field must be set to "Attributes". The user then selects the "Browse" button to select the file to be imported. **All imports must be in the comma separated value or *.csv format with double quotes as text qualifiers.**
 
 Just above the "Import Data" action button, you will see a checkbox that gives the user the options to "remove entities not included in uploaded file from the database". If this option is checked when a file is imported, the import process marks every existing attribute as removed by adding a "removed" date to their record, making them virtually invisible to the Acl module. The import file is then processed and if an attribute that was marked as removed appears in the import file, the attribute's removed date will be cleared, it's value updated to the value in the import file, and it will again become visible to the module. This allows a site administrator to make certain that only the user attributes in their import persist in this the system if they prefer to provide a definitive list of attributes in the import each time. Without this option selected, any attributes in the import will be appended to the currently active attributes.
 
-The fields of the import file for attributes are as follows. Optional fields are identified with an "(optional)" modifier:
+The fields of the import file for attributes are listed below. Optional fields are identified with an "(optional)" modifier. If a field is not considered to be optional and it is not present in the import file, the import file will fail validation and not be applied to the system:
 
 * **Identifier**
 
