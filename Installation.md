@@ -1,29 +1,29 @@
-# Installing the Zend ABAC ACL Module
+The following steps will walk you through incorporating the Zend ABAC ACL module into an existing Zend Framework to be used to control access to the various modules it may host.
 
-## Backup your current Zend PHP Framework Applications Directory
+# Backup your current Zend PHP Framework Applications Directory
 
 What should always be the first step in any changes in software development may not always be obvious to new programmers. Before attempting to install this or any other module into your current framework, always backup the current working set. It is most highly recommended that you install the module in a copy of your current framework in a separate development environment. 
 
-## Install the Doctrine ORM Module
+# Install the Doctrine ORM Module
 
 * If you do not have the Doctrine ORM Module installed in your Zend Framework already, you can follow the steps for installation of the Doctrine ORM module shown in the ReadMe at the bottom of the [Doctrine GitHub Page](https://github.com/doctrine/DoctrineORMModule).
 * If you want to further customize the behavior of the ACL, a basic understanding of the Doctrine ORM Module is essential. All the data entities that are persisted in the database by this module use the Doctrine ORM Module to do so.
 
-## Download the current ZIP archive of the files
+# Download the current ZIP archive of the files
 
 * Point your web browser to the Code page for this project at the [GitHub Code Page Link](https://github.com/decmade/zendAbacAcl)
 * Select the "Download ZIP" button in the top right corner of the main project page 
     ![screenshot](http://www.zendabacacl.net/wp-content/uploads/2016/04/acl_download.png)
 * Your web browser will go through it's file download process and you will have the ZIP file in the folder that you have chosen to send your downloads to. If you do not understand the latter sentence without me providing more clarification, **STOP! Get Help!** 
 
-## Extract the ZIP files into a folder 
+# Extract the ZIP files into a folder 
 
 * The specific steps involved with this process are dependent upon your operating system and how it handles ZIP files. Generally speaking, this process involves right-clicking on the ZIP file and choosing an option to "Extract ..." the contents from the context menu that appears beside it as the screenshot below shows from a Windows 10 OS:
 
 ![screenshot](http://www.zendabacacl.net/wp-content/uploads/2016/04/extract.png)
 
 
-## Add ACL tables to the database with a superuser account for administration:
+# Add ACL tables to the database with a superuser account for administration:
 * open the database that your Doctrine ORM configuration points to as your persistent storage for your site
 * run the following table creation scripts which was done in MySQL during development
 
@@ -108,13 +108,13 @@ VALUES
 ```
 This will add the 'dev' user with a default password of 'password' and assign it the 'siteadministrator' attribute set to a value of '1'. The 'siteadministrator' attribute is a mandatory one for having access to import user and attribute data. Any user with the 'siteadministrator' attribute set to '1' will be able to affect the permissions of other users.
 
-## Copy the Module Into Your Framework
+# Copy the Module Into Your Framework
 
 * Open the extracted files and navigate to: zendAbacAcl-master\module
 * Open the file structure for your existing Zend Framework web application and navigate to its "module" directory
 * Copy the "Acl" folder from the downloaded files into your Zend web application's "module" directory
 
-## Activate the Module In Your Framework
+# Activate the Module In Your Framework
 * Open the file structure for your existing Zend Framework web application and navigate to its "config" directory
 * Open the "application.config" file
 * add the "Acl" module to the $modules array as show below:
@@ -123,7 +123,7 @@ This will add the 'dev' user with a default password of 'password' and assign it
 
 **The module is functionally installed after completing this step, however, in order to interface with it and see feedback from it we need to install the User Button and message display elements into the site's layout.**
 
-## Add User Button to your default layout
+# Add User Button to your default layout
 * The main Application module of your Zend web application defines the default layout of your site in its directory structure at the following:
     [Your Site's Root Folder]\module\Application\view\layout\layout.phtml
 * To add the User Button to the navigation bar at is shown on the ![Demo](http://demo.zendabacacl.net) page, you will need to insert the following code into the layout file:
@@ -190,6 +190,6 @@ This will add the 'dev' user with a default password of 'password' and assign it
         	<?php echo $this->aclMessages; ?>
             <?php echo $this->content; ?>
 ```
-## All Done!!
+# All Done!!
 Now you can start setting permissions on routes and importing users and attributes according to your access control strategy.
 
