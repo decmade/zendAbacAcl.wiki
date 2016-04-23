@@ -1,4 +1,4 @@
-## Manual Import
+# Manual Import
 
 With the default configuration, only users with the "siteadministrator" attribute set to a value of "1", "true", or "Y" will be able to access the manual import interface. Users with the proper attributes will see the "Imports" option in the dropdown list of actions available through their User Button as shown below:
 
@@ -30,6 +30,11 @@ The fields of the import file for users are as follows. Optional fields are iden
 
   _This field is a shortcut to the status field that is more human readable. A value of "Y", "true", or "1" in this column is interpreted as indicating that the status of the user is 1 = Active. All other values in this column are regarded as 0 = Inactive. If this field is not present in the file, it is assumed that each user listed is to be an active user._
 
+
+# Automatic Imports #
+## Coming Soon
+
+Automatic importing capabilities are scheduled to be added with the next revision of the module. This will allow developers to use a console route to import data so that imports can be automated and scheduled as part of a nightly batch job process instead of having to manually import user files through the web interface.
 
 
 
