@@ -8,11 +8,11 @@ If this option is selected, the user will be routed to the Import Form as shown 
 
 ![screenshot](http://www.zendabacacl.net/wp-content/uploads/2016/04/Selection_029.png)
 
-In order to import users, the "Import Type" field must be set to "Users". The user then selects the "Browse" button to select the file to be imported.
+In order to import users, the "Import Type" field must be set to "Users". The user then selects the "Browse" button to select the file to be imported. **All imports must be in the comma separated value or *.csv format with double quotes as text qualifiers.**
 
-Just above the "Import Data" action button, you will see a checkbox that gives the user the options to "remove entities not included in uploaded file from the database". If this option is checked when a file is imported, the import process marks every users as removed by adding a "removed" date to their record, making them virtually invisible to the Acl module. The import is then processed and if a user that was marked as removed appears in the import file, the user's removed date will be clear and they will again become visible to the module. This allows a site administrator to make certain that only the users in their import have access to the system if they prefer to provide a definitive list each time. Without this option selected, any users in the import will be appended to the currently active users and any active users will continue to have access to the system after the import unless they are explicitly marked inactive in the import.
+Just above the "Import Data" action button, you will see a checkbox that gives the user the option to "remove entities not included in uploaded file from the database". If this option is checked when a file is imported, the import process marks every user as removed by adding a "removed" date to their record, making them virtually invisible to the Acl module. The import is then processed and if a user that was marked as removed appears in the import file, the user's removed date will be cleared and they will again become visible to the module. This allows a site administrator to make certain that only the users in their import have access to the system if they prefer to provide a definitive list of users each time. Without this option selected, any users in the import will be appended to the currently active users and any active users will continue to have access to the system after the import unless they are explicitly marked inactive with the import.
 
-The fields of the import file for users are as follows. Optional fields are identified with an "(optional)" modifier:
+The fields of the import file for users are listed below. Optional fields are identified with an "(optional)" modifier. If a field is not considered to be optional and it is not present in the import file, the import file will fail validation and not be applied to the system:
 
 * **Identifier**
 
