@@ -1,4 +1,4 @@
-# Manual Import
+# Manual Imports
 
 With the default configuration, only users with the "siteadministrator" attribute set to a value of "1", "true", or "Y" will be able to access the manual import interface. Users with the proper attributes will see the "Imports" option in the dropdown list of actions available through their User Button as shown below:
 
