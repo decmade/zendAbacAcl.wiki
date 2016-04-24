@@ -8,6 +8,6 @@ Once the site administrator selects the "Users" option, they will be routed to t
 
 Upon selecting the "Edit User" button next to a user, you will be sent to that user's edit page which contains the password update form as shown below:
 
-![screenshot](http://www.zendabacacl.net/wp-content/uploads/2016/04/Selection_032.png)
+![screenshot](http://www.zendabacacl.net/wp-content/uploads/2016/04/Selection_033.png)
 
 Enter the new password twice for confirmation and select the "Change Password" button to make the update effective. The user will immediately be able to log in with the password set.
