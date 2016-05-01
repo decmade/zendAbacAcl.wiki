@@ -79,4 +79,4 @@ Router permissions are added to a route's 'defaults' key such as:
    ),
 ),
 ```
-The ACL module will look for this the 'accessDqlConfig' key for every route upon dispatch and determine if there is an authenticated user and that authenticated if that user has the attributes specified in this key in addition to being active in the user table of the database. If no authenticate user is found, the module will direct the user to the sign in form and return to the orginally requested route upon successful authentication.
+The ACL module will look for this the 'accessDqlConfig' key for every route upon dispatch and determine if there is an active authenticated user and that authenticated user has the attributes specified in this key. If no authenticated user is found, the module will direct the user to the sign in form and return to the originally requested route upon successful authentication.
