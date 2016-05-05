@@ -183,7 +183,7 @@ This will add the 'dev' user with a default password of 'password' and assign it
 
 ![screenshot](http://www.zendabacacl.net/wp-content/uploads/2016/04/bad-wrap.png)
 
-## Add feedback messages into main layout
+# Add feedback messages into main layout
 * The feedback messages should be inserted in the body of the HTML in the layout.phtml file inside the same div as the content is placed to render as designed like in the example below:
 ```
 <!--  add flash messages for user feedback -->
