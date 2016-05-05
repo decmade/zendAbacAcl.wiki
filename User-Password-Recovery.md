@@ -10,4 +10,4 @@ Upon selecting the "Edit User" button next to a user, you will be sent to that u
 
 ![screenshot](http://www.zendabacacl.net/wp-content/uploads/2016/04/Selection_033.png)
 
-Enter the new password twice for confirmation and select the "Change Password" button to make the update effective. The user will immediately be able to log in with the password set.
+Enter the new password twice for confirmation and select the "Change Password" button to make the update effective. The user will immediately be able to log in with the new password set.
